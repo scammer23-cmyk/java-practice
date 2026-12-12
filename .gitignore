@@ -1,0 +1,20 @@
+# Java build outputs
+*.class
+out/
+build/
+target/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Local files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+hs_err_pid*.log

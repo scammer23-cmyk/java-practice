@@ -1,7 +1,9 @@
 package fundamentals;
 import java.util.Scanner;
 public class EvenOdd {
-    public static void main() {
+    static void main() 
+
+     {
         Scanner sc=new Scanner(System.in);
         System.out.print("Enter a number: ");
         int n= Math.abs(sc.nextInt());

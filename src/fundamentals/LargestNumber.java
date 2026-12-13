@@ -13,6 +13,11 @@ public class LargestNumber {
             System.out.print("Largest: "+ a);
         }else if(b>a && b>c){
             System.out.print("Largest: "+ b);
-        }
+        } else if (c>a && c>b)
+            System.out.print("Largest: "+ c);
+        else
+            System.out.print("All are equal!");
+        
+        sc.close();
     }
 }

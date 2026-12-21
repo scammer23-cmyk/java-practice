@@ -19,7 +19,7 @@ public class MagicNumber {
 
         System.out.print("Enter a number: ");
         int num=sc.nextInt();
-        
+
         while(num>9){
             num = sumDigits(num);
         }

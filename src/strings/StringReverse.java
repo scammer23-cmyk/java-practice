@@ -10,6 +10,7 @@ public class StringReverse {
             reversed += str.charAt(i);
         }
 
-        System.out.println(reversed);
+        System.out.println("Original String = " + str);
+        System.out.println("Reversed String = " + reversed);
     }
 }

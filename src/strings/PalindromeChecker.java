@@ -4,18 +4,28 @@ public class PalindromeChecker {
 
     static boolean isPalindrome(String str) {
 
-        String reversed = "";
+        int left = 0;
+        int right = str.length() - 1;
 
-        for (int i = str.length() - 1; i >= 0; i--) {
-            reversed += str.charAt(i);
+        while (left < right) {
+
+            if (str.charAt(left) != str.charAt(right)) {
+                return false;
+            }
+
+            left++;
+            right--;
         }
 
-        return str.equals(reversed);
+        return true;
     }
 
     public static void main(String[] args) {
 
         System.out.println(isPalindrome("madam"));
         System.out.println(isPalindrome("hello"));
+        System.out.println(isPalindrome("racecar"));
+        System.out.println(isPalindrome("a"));
+        System.out.println(isPalindrome(""));
     }
 }

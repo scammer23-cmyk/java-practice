@@ -2,7 +2,7 @@ package LeetCode;
 
 public class Pangram {
 
-    //method 2 -- optimizied
+    //method 2 -- optimized
     static boolean checkIfPangram(String sentence){
         boolean[] arr = new boolean[26];
         int count=0;
